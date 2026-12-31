@@ -15,37 +15,37 @@
 
   // Coordinates place the supplied cutouts on the desktop artboard and phone layout.
   const food = [
-    { id: 'eclair-long', label: 'Эклер', home: [391, 186, 304, -49], mobile: [58, 135, 105, -49],
+    { id: 'eclair-long', label: 'Эклер', home: [391, 186, 304, -49], mobile: [51, 57, 84, -49],
       plate: [768, 294, 304, 0], layer: 5 },
-    { id: 'cream-bun', label: 'Булочка со сливками', home: [603, 134, 172, 0], mobile: [151, 129, 70, 0],
+    { id: 'cream-bun', label: 'Булочка со сливками', home: [603, 134, 172, 0], mobile: [133, 38, 55, 0],
       plate: [718, 477, 172, 0], layer: 12 },
-    { id: 'mandarin-4', label: 'Мандаринка сверху', home: [987, 145, 141, 0], mobile: [241, 130, 62, 0],
+    { id: 'mandarin-4', label: 'Мандаринка сверху', home: [987, 145, 141, 0], mobile: [215, 34, 52, 0],
       plate: [707, 383, 141, 0], layer: 7 },
-    { id: 'cinnamon-pair', label: 'Корица сверху', home: [1139, 180, 174, -18], mobile: [326, 160, 76, -18],
+    { id: 'cinnamon-pair', label: 'Корица сверху', home: [1139, 180, 174, -18], mobile: [252, 92, 68, -18],
       plate: [936, 359, 174, 13], layer: 14 },
-    { id: 'eclair-diagonal', label: 'Второй эклер', home: [1288, 314, 217, 0], mobile: [351, 223, 66, 0],
+    { id: 'eclair-diagonal', label: 'Второй эклер', home: [1288, 314, 217, 0], mobile: [350, 63, 58, 0],
       plate: [1040, 372, 221, 0], layer: 5 },
-    { id: 'mandarin-2', label: 'Мандаринка слева', home: [430, 422, 141, 0], mobile: [43, 220, 57, 0],
+    { id: 'mandarin-2', label: 'Мандаринка слева', home: [430, 422, 141, 0], mobile: [169, 91, 48, 0],
       plate: [603, 446, 143, 0], layer: 9 },
-    { id: 'mandarin-1', label: 'Мандаринка сбоку', home: [458, 562, 132, 0], mobile: [28, 414, 46, 0],
+    { id: 'mandarin-1', label: 'Мандаринка сбоку', home: [458, 562, 132, 0], mobile: [111, 94, 39, 0],
       plate: [950, 388, 133, -16], layer: 10 },
-    { id: 'mandarin-3', label: 'Мандаринка снизу', home: [568, 657, 142, 0], mobile: [87, 509, 62, 0],
+    { id: 'mandarin-3', label: 'Мандаринка снизу', home: [568, 657, 142, 0], mobile: [95, 411, 54, 0],
       plate: [818, 352, 141, 164], layer: 8 },
-    { id: 'mandarin-5', label: 'Мандаринка справа', home: [1253, 478, 137, 0], mobile: [357, 410, 57, 0],
+    { id: 'mandarin-5', label: 'Мандаринка справа', home: [1253, 478, 137, 0], mobile: [335, 415, 50, 0],
       plate: [1023, 467, 136, 0], layer: 6 },
-    { id: 'cinnamon-diagonal', label: 'Палочки корицы', home: [735, 704, 157, 0], mobile: [146, 553, 74, 0],
+    { id: 'cinnamon-diagonal', label: 'Палочки корицы', home: [735, 704, 157, 0], mobile: [232, 473, 57, 0],
       plate: [751, 570, 157, 0], layer: 4 },
-    { id: 'cinnamon-short', label: 'Короткая корица', home: [517, 779, 123, 0], mobile: [47, 580, 57, 0],
+    { id: 'cinnamon-short', label: 'Короткая корица', home: [517, 779, 123, 0], mobile: [55, 475, 55, 0],
       plate: [624, 374, 123, 0], layer: 4 },
-    { id: 'cinnamon-pair', label: 'Корица справа', home: [1202, 764, 162, 0], mobile: [337, 561, 75, 0],
+    { id: 'cinnamon-pair', label: 'Корица справа', home: [1202, 764, 162, 0], mobile: [327, 475, 65, 0],
       plate: [1077, 483, 163, 0], layer: 4 },
-    { id: 'poppy-roll', label: 'Булочка с маком', home: [1278, 625, 233, 0], mobile: [304, 497, 91, 0],
+    { id: 'poppy-roll', label: 'Булочка с маком', home: [1278, 625, 233, 0], mobile: [264, 420, 74, 0],
       plate: [890, 537, 233, 0], layer: 13 },
-    { id: 'berry-tart', label: 'Корзиночка с ягодами', home: [1029, 701, 141, 0], mobile: [225, 568, 59, 0],
+    { id: 'berry-tart', label: 'Корзиночка с ягодами', home: [1029, 701, 141, 0], mobile: [172, 431, 60, 0],
       plate: [852, 430, 141, 0], layer: 15 },
-    { id: 'star-anise', label: 'Бадьян сверху', home: [1143, 100, 70, 0], mobile: [326, 106, 44, 0],
+    { id: 'star-anise', label: 'Бадьян сверху', home: [1143, 100, 70, 0], mobile: [294, 32, 45, 0],
       plate: [924, 323, 70, 0], layer: 16 },
-    { id: 'star-anise', label: 'Бадьян снизу', home: [402, 706, 75, 22], mobile: [30, 522, 43, 22],
+    { id: 'star-anise', label: 'Бадьян снизу', home: [402, 706, 75, 22], mobile: [31, 426, 43, 22],
       plate: [639, 525, 75, 22], layer: 16 },
   ];
 
@@ -69,7 +69,10 @@
   const startText = 'Собери тарелочку вкусняшек';
   const halfwayText = 'Мандаринки и корицу не выбрасывать!';
   const finalText = 'Загляни в холодильник';
-  const mobilePlateScale = 328 / 667;
+  const mobileBoard = {width: 390, height: 500};
+  const mobilePlateWidth = 286;
+  const mobilePlateCenterY = 134 + mobilePlateWidth * 904 / (2 * 1332);
+  const mobilePlateScale = mobilePlateWidth / 667;
 
   function coordinates(button, prefix, [x, y, width, rotation], sceneWidth, sceneHeight) {
     button.style.setProperty(`--${prefix}-x`, `${x / sceneWidth * 100}%`);
@@ -87,12 +90,12 @@
     button.style.setProperty('--plate-layer', item.layer);
     coordinates(button, 'home', item.home, 1440, 900);
     coordinates(button, 'plate', item.plate, 1440, 900);
-    coordinates(button, 'mobile', item.mobile, 390, 800);
+    coordinates(button, 'mobile', item.mobile, mobileBoard.width, mobileBoard.height);
     const [x, y, width, rotation] = item.plate;
     coordinates(button, 'mobile-plate', [
-      195 + (x - 836.5) * mobilePlateScale, 364.3 + (y - 431.5) * mobilePlateScale,
+      mobileBoard.width / 2 + (x - 836.5) * mobilePlateScale, mobilePlateCenterY + (y - 431.5) * mobilePlateScale,
       width * mobilePlateScale, rotation,
-    ], 390, 800);
+    ], mobileBoard.width, mobileBoard.height);
 
     const image = new Image();
     image.fetchPriority = 'low';

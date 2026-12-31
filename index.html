@@ -817,6 +817,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     display:grid;gap:4px;max-width:calc(100% - 38px);text-align:left;overflow-wrap:anywhere;
     color:#655951;font:400 1.05rem/1.15 Chickpeas,cursive;pointer-events:none
   }
+  .edition-credits[hidden] {display:none}
   .edition-credits a {color:inherit;text-decoration:none;pointer-events:auto}
   .edition-credits a:hover {text-decoration:underline}
   .edition-credits:has(#design-credit:not([hidden])) {bottom:clamp(18px,3.2vh,32px)}
@@ -826,9 +827,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     }
     .edition-credits,.edition-credits:has(#design-credit:not([hidden])) {
       left:16px;right:16px;bottom:max(28px,env(safe-area-inset-bottom));max-width:none;
-      display:flex;justify-content:space-between;align-items:flex-start;gap:12px;font-size:.64rem
+      display:flex;justify-content:flex-end;align-items:flex-start;gap:12px;font-size:.64rem
     }
-    #edition-credit {flex:none}
     #design-credit {text-align:right}
   }
   @media(max-width:650px) and (max-height:740px) {
@@ -1142,8 +1142,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <button data-choice="card" type="button" aria-label="Make your own card" data-label="makeCard" aria-pressed="false"><img class="thumb-art" fetchpriority="low" src="assets/thumb-card-4e5b58fc15.webp" alt="" decoding="async"><img class="thumb-selection" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTY5IiBoZWlnaHQ9IjE2NiIgdmlld0JveD0iMCAwIDE2OSAxNjYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0xMDkuNDIxIDE3Ljg3ODhDMTA3LjgyNSAxNy44Nzg4IDEwMi4xNTUgMTguNTQ5OCA4OC40MyAyNy4xOTI1QzgxLjMwMjEgMzEuNjgxMSA3MS4wODQyIDQwLjY4MjIgNjQuNDcwOCA0Ni4xMzEyQzU3Ljg1NzMgNTEuNTgwMyA1NS41NTg0IDUzLjc4NjUgNTEuMzI2NSA1OC45MjcxQzQ3LjA5NDUgNjQuMDY3NyA0MC45OTkyIDcyLjA3NTcgMzYuMDcxNCA3OS42NjM0QzMxLjE0MzYgODcuMjUxIDI3LjU2ODIgOTQuMTc1NiAyMy43ODMxIDEwMy42NzhDMTkuOTk3OSAxMTMuMTgxIDE2LjExMTQgMTI1LjA1MiAxMy45MTQ0IDEzMi4yM0MxMS4wODg0IDE0MS40NjMgMTAuOTI2MiAxNDUuNDggMTEuMjI5IDE0OC40NjdDMTEuNjk2OSAxNTMuMDg0IDIxLjY1MTMgMTU1LjQ2NCAzMy4xNDYyIDE1OC4xMTFDNDIuNzI4OSAxNjAuMzE4IDQ5LjgxNCAxNTkuMDI1IDUxLjg2NDQgMTU4Ljc5QzUzLjgzNTYgMTU4LjU2NCA1OS4wOTMgMTU1Ljc1IDc0Ljg2MzMgMTQ1LjIwN0M4Ni41NjgzIDEzNy4zODMgMTA0LjcxMSAxMjIuOTc2IDExNi45MDYgMTEyLjM2N0MxMjkuMTAyIDEwMS43NTggMTM0LjUyNiA5NC45ODU0IDE0MS4yMDggODQuNDk0NkMxNDcuODkgNzQuMDAzOCAxNTUuNjY2IDYwIDE2MC4xMDEgNTEuNTYzNUMxNjUuNzMgNDAuODUzNSAxNjYuODg1IDM0LjMwMjIgMTY3LjgwNiAyNy4xNjg0QzE2OS4wNDIgMTcuNTk5OSAxNjUuMzQyIDExLjY5NTkgMTYxLjYwMSA1LjkzNzkyQzE2MC4yMjIgMy44MTU3NCAxNTcuODY5IDIuNzYxMzYgMTU0Ljg2NiAxLjY0MDAyQzE1MC42ODcgMC4wNzg4NzggMTQxLjcwNyAwLjAzMzY1NzggMTI1LjY1OSAyLjA1MDRDMTE1Ljc0OCAzLjI5NTc2IDEwMi43NjIgOC4wNzU5NiA5NC4xNTgyIDEwLjk0MTFDODUuNTUzOSAxMy44MDYzIDgxLjg1NTIgMTUuNDAwMSA3Ny4wNjY1IDE4LjE0MDNDNzIuMjc3NyAyMC44ODA1IDY2LjUxMDggMjQuNzE5IDU4Ljk2NSAzMS4wOTg0QzUxLjQxOTIgMzcuNDc3OCA0Mi4yNjkxIDQ2LjI4MTggMzYuMDQzIDUyLjczOTFDMjkuODE2OCA1OS4xOTY0IDI2Ljc5MTkgNjMuMDQgMjMuOTE4MSA2Ny40OTAyQzIxLjA0NDMgNzEuOTQwNSAxOC40MTM0IDc2Ljg4MDcgMTUuMDU3NiA4NS4xMTEzQzExLjcwMTggOTMuMzQxOCA3LjcwMDg4IDEwNC43MTMgNS4yMTI5NCAxMTIuOTQ4QzIuNzI1IDEyMS4xODIgMS44NzEzNCAxMjUuOTM1IDEuMjg0MzQgMTMyLjMyNEMtMC4wMjM2NTY4IDE0Ni41NTkgMC40ODA0NjMgMTU1LjgzNyAxLjUxMjQ3IDE1OC4xNjRDMi42ODYwMyAxNjAuODEgNC42OTUyOSAxNjIuNDA1IDYuMTc0NDYgMTYzLjM4NEM5LjU0MzU1IDE2NS42MTUgMTcuNzU4NCAxNjUuMjA1IDI1LjM5NzUgMTYzLjYyNUMyOC41MTA3IDE2Mi45ODEgMzMuMjE5IDE2MC4yMiAzOS40NTc3IDE1Ni4yOTdDNDUuNjk2NSAxNTIuMzc1IDUzLjE0NzEgMTQ2Ljc5OCA2NS4yMzA1IDEzNS42NzJDNzcuMzE0IDEyNC41NDYgOTMuODA0NSAxMDguMDM5IDEwNi43NDcgOTMuMDk3NkMxMTkuNjkgNzguMTU2NCAxMjguNTg1IDY1LjI4MTUgMTM0LjAyNyA1Ny42NDc3QzEzOS40NjkgNTAuMDEzOCAxNDEuMTkgNDguMDExMSAxNDMuODczIDQ1LjE1MDgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlPSIjNDgzMjJBIi8+Cjwvc3ZnPgo=" alt="" aria-hidden="true"></button>
 <button id="special-preview" type="button" aria-label="Тарелочка с вкусняшками"><img class="thumb-art" fetchpriority="low" src="assets/thumb-special.webp" alt="" decoding="async"></button>
 </div></section>
-<footer class="edition-credits">
-  <span id="edition-credit"><span data-text="createdBy">Создано</span> <span>@iuliana.design</span></span>
+<footer class="edition-credits" hidden>
   <span id="design-credit" hidden></span>
 </footer>
 </main>
@@ -1160,13 +1159,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       </svg>
     </button>
 
-    <section class="composition" aria-label="Тарелочка с вкусняшками" aria-describedby="hint">
-      <img class="paper" src="special/assets/paper.webp" alt="Для тебя. От Юлианы."
-        width="1571" height="1228" fetchpriority="low" draggable="false">
-      <img class="plate" src="special/assets/plate.webp" alt="Серебряное блюдо"
-        width="1332" height="904" fetchpriority="low" draggable="false">
-      <div id="treats"></div>
-    </section>
+    <div class="composition-stage">
+      <section class="composition" aria-label="Тарелочка с вкусняшками" aria-describedby="hint">
+        <img class="paper" src="special/assets/paper.webp" alt="Для тебя. От Юлианы."
+          width="1571" height="1228" fetchpriority="low" draggable="false">
+        <img class="plate" src="special/assets/plate.webp" alt="Серебряное блюдо"
+          width="1332" height="904" fetchpriority="low" draggable="false">
+        <div id="treats"></div>
+      </section>
+    </div>
 
     <div class="hint-row">
       <p id="hint" role="status" aria-live="polite">Собери тарелочку вкусняшек</p>
@@ -1175,6 +1176,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <path d="M2 53C15 49 29 44 31 32 33 23 25 14 15 6m3 17L14 5l16 8"/>
       </svg>
     </div>
+
+    <button id="download" class="download" type="button">
+      Скачать
+      <svg viewBox="0 0 22 22" width="20" height="20" fill="none" stroke="currentColor"
+        stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 2v12m-5-5 5 5 5-5M2 13v3.7A3.3 3.3 0 0 0 5.3 20h11.4a3.3 3.3 0 0 0 3.3-3.3V13"/>
+      </svg>
+    </button>
+    <p id="download-status" class="sr-only" role="status"></p>
 
     <nav class="previews" aria-label="Превью открыток">
       <p class="preview-label">Тебе сюда
@@ -1201,15 +1211,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         </svg>
       </button>
     </nav>
-
-    <button id="download" class="download" type="button">
-      Скачать
-      <svg viewBox="0 0 22 22" width="20" height="20" fill="none" stroke="currentColor"
-        stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M11 2v12m-5-5 5 5 5-5M2 13v3.7A3.3 3.3 0 0 0 5.3 20h11.4a3.3 3.3 0 0 0 3.3-3.3V13"/>
-      </svg>
-    </button>
-    <p id="download-status" class="sr-only" role="status"></p>
   </main>
 </template>
 <script>
@@ -3251,6 +3252,7 @@ Promise.allSettled([peelCover, ...thumbArt]).then(() => { options.dataset.thumbs
   if (designer) {
     designCredit.textContent = ui.designerCredit.replace('{name}', () => designer);
     designCredit.hidden = false;
+    designCredit.closest('.edition-credits').hidden = false;
   }
   letter.lang = 'ru';
   showLetter();
