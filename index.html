@@ -962,6 +962,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 }
 </style>
 <style id="special-navigation">
+#card-view[hidden], #special-view[hidden] { display:none !important; }
+#page-title[tabindex="-1"]:focus { outline:none; }
 @media (min-width: 651px) {
   main:has(#scene:not([hidden])) .options { top: calc(20dvh - var(--page-top)); }
   .gallery .options { gap: clamp(8px,2.1dvh,20px); }
@@ -972,10 +974,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   .gallery .options button, main:has(.editor:not([hidden])) .options button { width: min(22%,88px); }
 }
 </style>
+<link rel="preload" href="special/style.css" as="style">
+<script src="special/plate.js" defer></script>
 </head>
 <body>
-<main>
-<header><h1 id="page-title">Письмо для тебя</h1><button id="gift-sound" class="gift-sound" type="button" aria-label="Sound on" aria-pressed="true"><img class="sound-on" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHZpZXdCb3g9IjAgMCAzMCAzMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTMuOTQ1ODMgMTcuNDEyN0MzLjUwODQxIDE2LjY4NCAzLjI3NzM0IDE1Ljg1MDEgMy4yNzczNCAxNS4wMDAyQzMuMjc3MzQgMTQuMTUwMyAzLjUwODQxIDEzLjMxNjQgMy45NDU4MyAxMi41ODc3QzQuMDgwMjUgMTIuMzYzNCA0LjI2MDEzIDEyLjE2OTYgNC40NzM5IDEyLjAxODlDNC42ODc2NyAxMS44NjgzIDQuOTMwNiAxMS43NjQgNS4xODcwOCAxMS43MTI3TDcuMzAzMzMgMTEuMjg5QzcuNDI5NTMgMTEuMjY0IDcuNTQzMzYgMTEuMTk2NSA3LjYyNTgzIDExLjA5NzdMMTAuMjEwOCA3Ljk5Mzk5QzExLjY4ODMgNi4yMTg5OSAxMi40MjgzIDUuMzMyNzQgMTMuMDg3MSA1LjU3MTQ5QzEzLjc0NTggNS44MTAyNCAxMy43NDgzIDYuOTY1MjQgMTMuNzQ4MyA5LjI3NTI0VjIwLjcyNzdDMTMuNzQ4MyAyMy4wMzY1IDEzLjc0ODMgMjQuMTkwMiAxMy4wODgzIDI0LjQzMDJDMTIuNDI5NiAyNC42Njc3IDExLjY4OTYgMjMuNzgxNSAxMC4yMTIxIDIyLjAwNzdMNy42MjMzMyAxOC45MDI3QzcuNTQxMTggMTguODA0MiA3LjQyNzgzIDE4LjczNjcgNy4zMDIwOCAxOC43MTE1TDUuMTg1ODMgMTguMjg3N0M0LjkyOTM1IDE4LjIzNjUgNC42ODY0MiAxOC4xMzIyIDQuNDcyNjUgMTcuOTgxNUM0LjI1ODg4IDE3LjgzMDggNC4wODAyNSAxNy42MzcxIDMuOTQ1ODMgMTcuNDEyN1oiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE5LjQxOCAxMC41ODA5QzIwLjU4NDMgMTEuNzQ3MiAyMS4yNDIzIDEzLjMyNzIgMjEuMjQ4NiAxNC45NzY1QzIxLjI1NDkgMTYuNjI1OCAyMC42MDkgMTguMjEwOCAxOS40NTE3IDE5LjM4NTlNMjQuNTY5MiA3LjkyOTY5QzI2LjQzNTMgOS43OTU1MiAyNy40ODgyIDEyLjMyMzMgMjcuNDk4NSAxNC45NjIxQzI3LjUwODggMTcuNjAwOSAyNi40NzU2IDIwLjEzNjggMjQuNjI0MiAyMi4wMTcyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPC9zdmc+Cg==" alt="" aria-hidden="true"><img class="sound-off" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHZpZXdCb3g9IjAgMCAzMCAzMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTMuOTQ1ODMgMTcuNDEyN0MzLjUwODQxIDE2LjY4NCAzLjI3NzM0IDE1Ljg1MDEgMy4yNzczNCAxNS4wMDAyQzMuMjc3MzQgMTQuMTUwMyAzLjUwODQxIDEzLjMxNjQgMy45NDU4MyAxMi41ODc3QzQuMDgwMjUgMTIuMzYzNCA0LjI2MDEzIDEyLjE2OTYgNC40NzM5IDEyLjAxODlDNC42ODc2NyAxMS44NjgzIDQuOTMwNiAxMS43NjQgNS4xODcwOCAxMS43MTI3TDcuMzAzMzMgMTEuMjg5QzcuNDI5NTMgMTEuMjY0IDcuNTQzMzYgMTEuMTk2NSA3LjYyNTgzIDExLjA5NzdMMTAuMjEwOCA3Ljk5Mzk5QzExLjY4ODMgNi4yMTg5OSAxMi40MjgzIDUuMzMyNzQgMTMuMDg3MSA1LjU3MTQ5QzEzLjc0NTggNS44MTAyNCAxMy43NDgzIDYuOTY1MjQgMTMuNzQ4MyA5LjI3NTI0VjIwLjcyNzdDMTMuNzQ4MyAyMy4wMzY1IDEzLjc0ODMgMjQuMTkwMiAxMy4wODgzIDI0LjQzMDJDMTIuNDI5NiAyNC42Njc3IDExLjY4OTYgMjMuNzgxNSAxMC4yMTIxIDIyLjAwNzdMNy42MjMzMyAxOC45MDI3QzcuNTQxMTggMTguODA0MiA3LjQyNzgzIDE4LjczNjcgNy4zMDIwOCAxOC43MTE1TDUuMTg1ODMgMTguMjg3N0M0LjkyOTM1IDE4LjIzNjUgNC42ODY0MiAxOC4xMzIyIDQuNDcyNjUgMTcuOTgxNUM0LjI1ODg4IDE3LjgzMDggNC4wODAyNSAxNy42MzcxIDMuOTQ1ODMgMTcuNDEyN1oiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE4Ljc1IDE4Ljc1TDI2LjI1IDExLjI1TTI2LjI1IDE4Ljc1TDE4Ljc1IDExLjI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPC9zdmc+Cg==" alt="" aria-hidden="true"></button></header>
+<main id="card-view">
+<header><h1 id="page-title" tabindex="-1">Письмо для тебя</h1><button id="gift-sound" class="gift-sound" type="button" aria-label="Sound on" aria-pressed="true"><img class="sound-on" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHZpZXdCb3g9IjAgMCAzMCAzMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTMuOTQ1ODMgMTcuNDEyN0MzLjUwODQxIDE2LjY4NCAzLjI3NzM0IDE1Ljg1MDEgMy4yNzczNCAxNS4wMDAyQzMuMjc3MzQgMTQuMTUwMyAzLjUwODQxIDEzLjMxNjQgMy45NDU4MyAxMi41ODc3QzQuMDgwMjUgMTIuMzYzNCA0LjI2MDEzIDEyLjE2OTYgNC40NzM5IDEyLjAxODlDNC42ODc2NyAxMS44NjgzIDQuOTMwNiAxMS43NjQgNS4xODcwOCAxMS43MTI3TDcuMzAzMzMgMTEuMjg5QzcuNDI5NTMgMTEuMjY0IDcuNTQzMzYgMTEuMTk2NSA3LjYyNTgzIDExLjA5NzdMMTAuMjEwOCA3Ljk5Mzk5QzExLjY4ODMgNi4yMTg5OSAxMi40MjgzIDUuMzMyNzQgMTMuMDg3MSA1LjU3MTQ5QzEzLjc0NTggNS44MTAyNCAxMy43NDgzIDYuOTY1MjQgMTMuNzQ4MyA5LjI3NTI0VjIwLjcyNzdDMTMuNzQ4MyAyMy4wMzY1IDEzLjc0ODMgMjQuMTkwMiAxMy4wODgzIDI0LjQzMDJDMTIuNDI5NiAyNC42Njc3IDExLjY4OTYgMjMuNzgxNSAxMC4yMTIxIDIyLjAwNzdMNy42MjMzMyAxOC45MDI3QzcuNTQxMTggMTguODA0MiA3LjQyNzgzIDE4LjczNjcgNy4zMDIwOCAxOC43MTE1TDUuMTg1ODMgMTguMjg3N0M0LjkyOTM1IDE4LjIzNjUgNC42ODY0MiAxOC4xMzIyIDQuNDcyNjUgMTcuOTgxNUM0LjI1ODg4IDE3LjgzMDggNC4wODAyNSAxNy42MzcxIDMuOTQ1ODMgMTcuNDEyN1oiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE5LjQxOCAxMC41ODA5QzIwLjU4NDMgMTEuNzQ3MiAyMS4yNDIzIDEzLjMyNzIgMjEuMjQ4NiAxNC45NzY1QzIxLjI1NDkgMTYuNjI1OCAyMC42MDkgMTguMjEwOCAxOS40NTE3IDE5LjM4NTlNMjQuNTY5MiA3LjkyOTY5QzI2LjQzNTMgOS43OTU1MiAyNy40ODgyIDEyLjMyMzMgMjcuNDk4NSAxNC45NjIxQzI3LjUwODggMTcuNjAwOSAyNi40NzU2IDIwLjEzNjggMjQuNjI0MiAyMi4wMTcyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPC9zdmc+Cg==" alt="" aria-hidden="true"><img class="sound-off" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHZpZXdCb3g9IjAgMCAzMCAzMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTMuOTQ1ODMgMTcuNDEyN0MzLjUwODQxIDE2LjY4NCAzLjI3NzM0IDE1Ljg1MDEgMy4yNzczNCAxNS4wMDAyQzMuMjc3MzQgMTQuMTUwMyAzLjUwODQxIDEzLjMxNjQgMy45NDU4MyAxMi41ODc3QzQuMDgwMjUgMTIuMzYzNCA0LjI2MDEzIDEyLjE2OTYgNC40NzM5IDEyLjAxODlDNC42ODc2NyAxMS44NjgzIDQuOTMwNiAxMS43NjQgNS4xODcwOCAxMS43MTI3TDcuMzAzMzMgMTEuMjg5QzcuNDI5NTMgMTEuMjY0IDcuNTQzMzYgMTEuMTk2NSA3LjYyNTgzIDExLjA5NzdMMTAuMjEwOCA3Ljk5Mzk5QzExLjY4ODMgNi4yMTg5OSAxMi40MjgzIDUuMzMyNzQgMTMuMDg3MSA1LjU3MTQ5QzEzLjc0NTggNS44MTAyNCAxMy43NDgzIDYuOTY1MjQgMTMuNzQ4MyA5LjI3NTI0VjIwLjcyNzdDMTMuNzQ4MyAyMy4wMzY1IDEzLjc0ODMgMjQuMTkwMiAxMy4wODgzIDI0LjQzMDJDMTIuNDI5NiAyNC42Njc3IDExLjY4OTYgMjMuNzgxNSAxMC4yMTIxIDIyLjAwNzdMNy42MjMzMyAxOC45MDI3QzcuNTQxMTggMTguODA0MiA3LjQyNzgzIDE4LjczNjcgNy4zMDIwOCAxOC43MTE1TDUuMTg1ODMgMTguMjg3N0M0LjkyOTM1IDE4LjIzNjUgNC42ODY0MiAxOC4xMzIyIDQuNDcyNjUgMTcuOTgxNUM0LjI1ODg4IDE3LjgzMDggNC4wODAyNSAxNy42MzcxIDMuOTQ1ODMgMTcuNDEyN1oiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE4Ljc1IDE4Ljc1TDI2LjI1IDExLjI1TTI2LjI1IDE4Ljc1TDE4Ljc1IDExLjI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPC9zdmc+Cg==" alt="" aria-hidden="true"></button></header>
 <svg class="gift-art-definitions" aria-hidden="true" width="0" height="0"><defs>
 <g id="gift-tag">
 <path d="M310 210C313 221 326 231 329 233C351 229 332 254 342 262" fill="none" stroke="#96875e" stroke-width="2.8"/>
@@ -1143,6 +1147,71 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <span id="design-credit" hidden></span>
 </footer>
 </main>
+<div id="special-view" hidden></div>
+<template id="special-layout">
+  <main class="gift" aria-labelledby="title">
+    <h1 id="title" class="title" lang="en" tabindex="-1">Special</h1>
+    <button class="sound" type="button" aria-label="Звук включён" aria-pressed="true" title="Звук">
+      <svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor"
+          stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 13h3l6-6c.8-.8 1.8-.4 1.8.8v16.4c0 1.2-1 1.6-1.8.8l-6-6H5c-1.1 0-1.6-.6-1.6-1.7v-2.6C3.4 13.6 3.9 13 5 13Z"/>
+        <path class="sound-on" d="M21 11a7.9 7.9 0 0 1 0 10m4.7-13.2a13 13 0 0 1 0 16.4"/>
+        <path class="sound-off" d="m21 13 6 6m0-6-6 6"/>
+      </svg>
+    </button>
+
+    <section class="composition" aria-label="Тарелочка с вкусняшками" aria-describedby="hint">
+      <img class="paper" src="special/assets/paper.webp" alt="Для тебя. От Юлианы."
+        width="1571" height="1228" fetchpriority="low" draggable="false">
+      <img class="plate" src="special/assets/plate.webp" alt="Серебряное блюдо"
+        width="1332" height="904" fetchpriority="low" draggable="false">
+      <div id="treats"></div>
+    </section>
+
+    <div class="hint-row">
+      <p id="hint" role="status" aria-live="polite">Собери тарелочку вкусняшек</p>
+      <svg class="hint-arrow" viewBox="0 0 34 56" fill="none" stroke="currentColor"
+          stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M2 53C15 49 29 44 31 32 33 23 25 14 15 6m3 17L14 5l16 8"/>
+      </svg>
+    </div>
+
+    <nav class="previews" aria-label="Превью открыток">
+      <p class="preview-label">Тебе сюда
+        <svg viewBox="0 0 30 44" fill="none" stroke="currentColor" stroke-width="1"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 3c15 3 26 10 23 21-1 5-6 10-13 16m4-15-5 16 15-8"/>
+        </svg>
+      </p>
+      <button class="preview mandarin-preview" type="button" data-site-section="mandarin" aria-label="Мандаринка">
+        <img src="assets/thumb-mandarin-7acf29d9e9.webp" alt="" draggable="false">
+      </button>
+      <button class="preview parcel-preview" type="button" data-site-section="box" aria-label="Открытка в упаковке">
+        <img src="assets/thumb-box-f17f68c987.webp" alt="" draggable="false">
+      </button>
+      <button class="preview card-preview" type="button" data-site-section="card" aria-label="Собрать открытку">
+        <img src="assets/thumb-card-4e5b58fc15.webp" alt="" draggable="false">
+      </button>
+      <button class="preview plate-preview" type="button" aria-label="К тарелочке" aria-current="true">
+        <img src="special/assets/plate.webp" width="1332" height="904" alt="" draggable="false">
+        <svg class="selection" viewBox="0 0 190 174" fill="none" stroke="currentColor"
+            stroke-width=".92" aria-hidden="true">
+          <path d="M33 140C47 83 105 27 151 11c49-18 50 12 32 48-18 36-77 87-120 105-31 13-38 2-30-24Z"/>
+          <path d="M18 127C30 83 95 36 141 21c37-11 38 14 21 41-24 38-70 83-111 100-31 13-42-4-33-35Z"/>
+        </svg>
+      </button>
+    </nav>
+
+    <button id="download" class="download" type="button">
+      Скачать
+      <svg viewBox="0 0 22 22" width="20" height="20" fill="none" stroke="currentColor"
+        stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 2v12m-5-5 5 5 5-5M2 13v3.7A3.3 3.3 0 0 0 5.3 20h11.4a3.3 3.3 0 0 0 3.3-3.3V13"/>
+      </svg>
+    </button>
+    <p id="download-status" class="sr-only" role="status"></p>
+  </main>
+</template>
 <script>
 const scene = document.querySelector('#scene');
 const pageTitle = document.querySelector('#page-title');
@@ -1853,31 +1922,70 @@ tear.addEventListener('click', event => {
   }
 });
 
+const cardView = document.querySelector('#card-view');
+const specialView = document.querySelector('#special-view');
+const specialPreview = document.querySelector('#special-preview');
+let specialReady = false;
+let activeSection;
+
 function sectionFromHash() {
   const section = new URLSearchParams(location.hash.slice(1)).get('section');
-  return section === 'box' || section === 'card' ? section : 'mandarin';
+  return section === 'box' || section === 'card' || section === 'special' ? section : 'mandarin';
 }
 
-choices.forEach(button => button.addEventListener('click', () => {
-  const section = button.dataset.choice;
-  show(section);
-  const url = new URL(location.href);
-  const params = new URLSearchParams(url.hash.slice(1));
-  if (section === 'mandarin') params.delete('section');
-  else params.set('section',section);
-  url.hash = params.toString();
-  history.replaceState(null,'',url);
-}));
-document.querySelector('#special-preview').addEventListener('click', () => {
-  const url = new URL('special/',location.href);
-  const message = new URLSearchParams(location.hash.slice(1)).get('note');
-  if (message) url.hash = new URLSearchParams({note:message}).toString();
-  location.href = url;
-});
-window.addEventListener('hashchange', () => {
-  const section = sectionFromHash();
-  if (document.querySelector('[data-choice][aria-pressed="true"]')?.dataset.choice !== section) show(section);
-});
+function renderSection(section, reset = false) {
+  const openingSpecial = section === 'special';
+  const waitingForSpecial = openingSpecial && !specialReady;
+  if (waitingForSpecial) specialPreview.setAttribute('aria-busy', 'true');
+  else specialPreview.removeAttribute('aria-busy');
+  if (waitingForSpecial || (activeSection === section && !reset)) return;
+
+  const leavingSpecial = activeSection === 'special' && !openingSpecial;
+  if (openingSpecial) {
+    resetFilm();
+    resetRibbon();
+    cancelSounds();
+    cancelAnimationFrame(snowFrame);
+    if (wishDialog.open) wishDialog.close();
+    cardView.hidden = true;
+    specialView.hidden = false;
+    specialView.shadowRoot.getElementById('title').focus({preventScroll:true});
+  } else {
+    if (leavingSpecial) specialView.dispatchEvent(new Event('special-close'));
+    specialView.hidden = true;
+    cardView.hidden = false;
+    show(section);
+    if (leavingSpecial) {
+      cardView.dispatchEvent(new Event('card-visible'));
+      if (section !== 'card') pageTitle.focus({preventScroll:true});
+    }
+  }
+  activeSection = section;
+  if (openingSpecial || leavingSpecial) window.scrollTo(0,0);
+}
+
+function navigateSection(section) {
+  const previous = sectionFromHash();
+  if (previous !== section) {
+    const url = new URL(location.href);
+    const params = new URLSearchParams(url.hash.slice(1));
+    if (section === 'mandarin') params.delete('section');
+    else params.set('section',section);
+    url.hash = params.toString();
+    if (section === 'special' || previous === 'special') history.pushState(null,'',url);
+    else history.replaceState(null,'',url);
+  }
+  renderSection(section, section !== 'special');
+}
+
+choices.forEach(button => button.addEventListener('click', () => navigateSection(button.dataset.choice)));
+specialPreview.addEventListener('click', () => navigateSection('special'));
+specialView.addEventListener('special-navigate', event => navigateSection(event.detail));
+specialView.addEventListener('special-ready', () => {
+  specialReady = true;
+  renderSection(sectionFromHash());
+}, {once:true});
+window.addEventListener('hashchange', () => renderSection(sectionFromHash()));
 reset.addEventListener('click', () => {
   show(scene.dataset.kind);
   (scene.dataset.kind === 'mandarin' ? tear : untie).focus({preventScroll:true});
@@ -2260,6 +2368,7 @@ function animateCardSnow(time) {
 }
 
 function syncCardBackdrop() {
+  if (cardView.hidden) return;
   const preset = backgroundControl.value;
   if (!editor.hidden) {
     for (const name of new Set(['paper', preset, 'printGrain', 'ornamentGlow'])) {
@@ -3079,7 +3188,9 @@ function prepareScene(kind) {
 
 const options = document.querySelector('.options');
 const thumbArt = [...options.querySelectorAll('.thumb-art')].map(image => image.decode());
-show(sectionFromHash());
+const initialSection = sectionFromHash();
+if (initialSection === 'special') cardView.hidden = true;
+renderSection(initialSection);
 Promise.allSettled([peelCover, ...thumbArt]).then(() => { options.dataset.thumbsReady = ''; });
 </script>
 <script id="card-edition" type="application/json">{"allowLinkMessage": true, "message": "Будем считать, что ты хорошо себя вел в этом году, и так как я часто далеко, то пусть тебя греет пледик. С новым годом и пусть хотя бы для нас он будет лучше предыдущего, да и вообще ;)", "greeting": "Кушай вкусняшки и побольше мандаринок!! С новым годом!"}</script>
@@ -3145,6 +3256,7 @@ Promise.allSettled([peelCover, ...thumbArt]).then(() => { options.dataset.thumbs
   showLetter();
   document.fonts.ready.then(fitLetter);
   window.addEventListener('hashchange', showLetter);
+  cardView.addEventListener('card-visible', fitLetter);
   window.addEventListener('resize', fitLetter);
 })();
 </script>
