@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fdfcfb">
+  <title>Тарелочка для тебя</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-mandarin.png">
+  <link rel="preload" href="assets/chickpeas.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="plate.js" defer></script>
+</head>
+<body>
+  <main class="gift" aria-labelledby="title">
+    <h1 id="title" class="title" lang="en">Special</h1>
+    <button class="sound" type="button" aria-label="Звук включён" aria-pressed="true" title="Звук">
+      <svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor"
+          stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 13h3l6-6c.8-.8 1.8-.4 1.8.8v16.4c0 1.2-1 1.6-1.8.8l-6-6H5c-1.1 0-1.6-.6-1.6-1.7v-2.6C3.4 13.6 3.9 13 5 13Z"/>
+        <path class="sound-on" d="M21 11a7.9 7.9 0 0 1 0 10m4.7-13.2a13 13 0 0 1 0 16.4"/>
+        <path class="sound-off" d="m21 13 6 6m0-6-6 6"/>
+      </svg>
+    </button>
+
+    <section class="composition" aria-label="Тарелочка с вкусняшками" aria-describedby="hint">
+      <img class="paper" src="assets/paper.webp" alt="Для тебя. От Юлианы."
+        width="1571" height="1228" fetchpriority="high" draggable="false">
+      <img class="plate" src="assets/plate.webp" alt="Серебряное блюдо"
+        width="1332" height="904" fetchpriority="high" draggable="false">
+      <div id="treats"></div>
+    </section>
+
+    <div class="hint-row">
+      <p id="hint" role="status" aria-live="polite">Собери тарелочку вкусняшек</p>
+      <svg class="hint-arrow" viewBox="0 0 34 56" fill="none" stroke="currentColor"
+          stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M2 53C15 49 29 44 31 32 33 23 25 14 15 6m3 17L14 5l16 8"/>
+      </svg>
+    </div>
+
+    <nav class="previews" aria-label="Превью открыток">
+      <p class="preview-label">Тебе сюда
+        <svg viewBox="0 0 30 44" fill="none" stroke="currentColor" stroke-width="1"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 3c15 3 26 10 23 21-1 5-6 10-13 16m4-15-5 16 15-8"/>
+        </svg>
+      </p>
+      <a class="preview mandarin-preview" href="../" aria-label="Мандаринка">
+        <img src="../assets/thumb-mandarin-7acf29d9e9.webp" alt="" draggable="false">
+      </a>
+      <a class="preview parcel-preview" href="../#section=box" aria-label="Открытка в упаковке">
+        <img src="../assets/thumb-box-f17f68c987.webp" alt="" draggable="false">
+      </a>
+      <a class="preview card-preview" href="../#section=card" aria-label="Собрать открытку">
+        <img src="../assets/thumb-card-4e5b58fc15.webp" alt="" draggable="false">
+      </a>
+      <button class="preview plate-preview" type="button" aria-label="К тарелочке" aria-current="true">
+        <img src="assets/plate.webp" width="1332" height="904" alt="" draggable="false">
+        <svg class="selection" viewBox="0 0 190 174" fill="none" stroke="currentColor"
+            stroke-width=".92" aria-hidden="true">
+          <path d="M33 140C47 83 105 27 151 11c49-18 50 12 32 48-18 36-77 87-120 105-31 13-38 2-30-24Z"/>
+          <path d="M18 127C30 83 95 36 141 21c37-11 38 14 21 41-24 38-70 83-111 100-31 13-42-4-33-35Z"/>
+        </svg>
+      </button>
+    </nav>
+
+    <button id="download" class="download" type="button">
+      Скачать
+      <svg viewBox="0 0 22 22" width="20" height="20" fill="none" stroke="currentColor"
+        stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 2v12m-5-5 5 5 5-5M2 13v3.7A3.3 3.3 0 0 0 5.3 20h11.4a3.3 3.3 0 0 0 3.3-3.3V13"/>
+      </svg>
+    </button>
+    <p id="download-status" class="sr-only" role="status"></p>
+  </main>
+
+</body>
+</html>
